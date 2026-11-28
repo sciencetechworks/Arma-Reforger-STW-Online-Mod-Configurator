@@ -1,14 +1,10 @@
 {
     "version": 2,
-    "cachedCircuitReviewIntervalSeconds": 30.0,
-    "cachedCircuitPlayerSafeRadiusMeters": 750.0,
-    "cachedCircuitPlayerMigrationEnabled": true,
-    "cachedCircuitMaximumTrucks": 2,
-    "cachedCircuitMinimumLengthMeters": 1000.0,
+    "vehicleSystemScheme": "PLAYER_BUBBLE",
     "automaticSpawningEnabled": true,
     "enableNativeAIHandoff": true,
     "scenarioTruckCount": 12,
-    "maximumActiveTrucks": 18,
+    "maximumActiveTrucks": 16,
     "startupSpawnDelaySeconds": 10.0,
     "destinationMinimumDistanceMeters": 1200.0,
     "destinationMaximumDistanceMeters": 12000.0,
@@ -18,6 +14,11 @@
     "nativeWaypointSpacingMeters": 250.0,
     "operationIntervalSeconds": 10.0,
     "routeRefreshIntervalSeconds": 10.0,
+    "cachedCircuitReviewIntervalSeconds": 30.0,
+    "cachedCircuitPlayerSafeRadiusMeters": 1500.0,
+    "cachedCircuitPlayerMigrationEnabled": true,
+    "cachedCircuitMaximumTrucks": 2,
+    "cachedCircuitMinimumLengthMeters": 1000.0,
     "movementTickSeconds": 0.25,
     "distantMovementIntervalSeconds": 3.0,
     "minimumMovementSpeedKmh": 20.0,
@@ -37,7 +38,13 @@
     "respawnPlayerSafeRadiusMeters": 1500.0,
     "respawnRetryMinutes": 5.0,
     "enableDiagnostics": false,
+    "debugRouteOverlayEnabled": true,
+    "debugRouteOverlayDrawPolylines": false,
+    "debugRouteOverlayGameMasterOnly": true,
+    "debugRouteOverlayRefreshSeconds": 30.0,
+    "debugRouteHistorySamples": 12,
     "enabledFactionKeys": [
-        "RHS_AFRF"
+        "RHS_AFRF",
+        "FFAA"
     ]
 }

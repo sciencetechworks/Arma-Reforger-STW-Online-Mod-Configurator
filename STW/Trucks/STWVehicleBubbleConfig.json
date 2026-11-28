@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "playerBubbleRadiusMeters": 700.0,
+    "playerBubbleRetentionRadiusMeters": 900.0,
+    "playerBubbleDespawnRadiusMeters": 1100.0,
+    "playerBubbleMovementThresholdMeters": 100.0,
+    "playerBubbleMergeDistanceMeters": 650.0,
+    "playerBubbleSplitDistanceMeters": 900.0,
+    "playerBubbleDespawnGraceSeconds": 60.0,
+    "playerBubbleMinimumFrontierSegmentSeparationMeters": 150.0,
+    "minimumSpawnIntervalSeconds": 20.0,
+    "maximumSpawnIntervalSeconds": 60.0
+}
