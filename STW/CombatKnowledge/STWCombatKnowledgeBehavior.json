@@ -45,6 +45,7 @@
     "playerMortarRoundIntervalSeconds": 1.0,
     "mortarHEAimErrorMinimumMeters": 15.0,
     "mortarHEAimErrorMaximumMeters": 45.0,
+    "automatedMortarDispersalRadiusMeters": 125.0,
     "automatedSupportContactCooldownSeconds": 180.0,
     "automatedSupportRetryBaseSeconds": 30.0,
     "automatedSupportRetryMaximumSeconds": 60.0,
