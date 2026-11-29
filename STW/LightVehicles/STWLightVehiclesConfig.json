@@ -1,5 +1,9 @@
 {
-    "version": 14,
+    "version": 15,
+    "vehicleSystemScheme": "PLAYER_BUBBLE",
+    "playerBubbleRadiusMeters": 450.0,
+    "playerBubblePoolSize": 4,
+    "playerBubbleUpdateSeconds": 5.0,
     "cachedCircuitPlayerMigrationEnabled": true,
     "cachedCircuitPlayerMigrationIntervalSeconds": 300.0,
     "vehicleMaintenanceIntervalSeconds": 600.0,
@@ -42,11 +46,15 @@
     "automaticVehicleQuotas": [
         {
             "factionKey": "RHS_USAF",
-            "automaticVehicleCount": 2
+            "automaticVehicleCount": 1
         },
         {
             "factionKey": "RHS_AFRF",
             "automaticVehicleCount": 3
+        },
+        {
+            "factionKey": "FFAA",
+            "automaticVehicleCount": 2
         }
     ],
     "minimumAutomaticSeparationMeters": 750.0,
@@ -58,7 +66,8 @@
     "freeRoamMaximumDistanceMeters": 5000.0,
     "enabledFactionKeys": [
         "RHS_USAF",
-        "RHS_AFRF"
+        "RHS_AFRF",
+        "FFAA"
     ],
     "excludedFactionKeys": [
         "CIV",
@@ -67,7 +76,8 @@
     "combatSupportDiagnostics": false,
     "preferredUSFactionKeys": [
         "US",
-        "RHS_USAF"
+        "RHS_USAF",
+        "FFAA"
     ],
     "preferredUSSRFactionKeys": [
         "USSR",
