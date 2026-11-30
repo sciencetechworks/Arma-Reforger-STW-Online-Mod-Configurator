@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "vehicleSystemScheme": "PLAYER_BUBBLE",
+  "playerBubbleRadiusMeters": 400,
+  "playerBubbleRetentionRadiusMeters": 550,
+  "playerBubbleDespawnRadiusMeters": 700,
+  "bubbleMaintenanceIntervalSeconds": 1,
+  "playerBubblePoolSize": 4,
+  "safeSpawnDistanceMeters": 350,
+  "minimumSpawnSeparationMeters": 150,
+  "objectiveCircuitRadiusMeters": 120,
+  "bubbleExitDistanceMeters": 700,
+  "routeRefreshGraceSeconds": 15,
+  "returnWatchdogSeconds": 120,
+  "supportArrivalRadiusMeters": 75,
+  "protectPlayerOccupants": true,
+  "diagnosticsEnabled": false
+}
