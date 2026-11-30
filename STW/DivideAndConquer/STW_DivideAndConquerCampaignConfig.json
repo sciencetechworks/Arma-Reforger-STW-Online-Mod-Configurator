@@ -115,8 +115,8 @@
     "showReinforcementTokenMarkers": false,
     "showReinforcementAddonMarkers": true,
     "reinforcementMinimumPlayerDistanceMeters": 250,
-    "blueSniperReinforcementPool": 8,
-    "blueAntiAirReinforcementPool": 8,
-    "redSniperReinforcementPool": 8,
-    "redAntiAirReinforcementPool": 8
+    "blueSniperReinforcementPool": 3,
+    "blueAntiAirReinforcementPool": 1,
+    "redSniperReinforcementPool": 3,
+    "redAntiAirReinforcementPool": 1
 }
