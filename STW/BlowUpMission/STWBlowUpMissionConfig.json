@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "markersEnabled": true,
+  "missionFactions": [
+    "RHS_AFRF"
+  ],
+  "maximumVehicleTargets": 6,
+  "maximumFixedTargets": 3,
+  "vehicleMissionChancePercent": 65,
+  "allowMixedCivilianMilitaryVehicles": false,
+  "scatterVehicleTargets": false,
+  "radarOutsideSettlementDistanceMeters": 350,
+  "vehicleRowSpacingMeters": 8,
+  "sleepWakeEnabled": true,
+  "sleepRadiusMeters": 1200,
+  "wakeRadiusMeters": 900,
+  "sleepGraceSeconds": 90,
+  "enablePatrols": true,
+  "enableSpecialForces": true,
+  "maximumPatrols": 2,
+  "patrolUnitsMinimum": 4,
+  "patrolUnitsMaximum": 6,
+  "patrolRadiusMeters": 250,
+  "specialistChance": 0.15000000596046448,
+  "antiTankSpecialistChance": 0.5,
+  "generateTowerShooters": false,
+  "maximumTowerShooters": 2
+}

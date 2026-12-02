@@ -23,6 +23,7 @@
     "maximumActiveStrongholdTokens": 2,
     "maximumActiveSpecialForcesTokens": 3,
     "maximumActiveCombatZoneTokens": 2,
+	"maximumBlowUpMissionTokens": 1
     "combatZoneSingleFaction": false,
     "combatZoneRequesterPercentage": 75.0,
     "combatZoneOpposingPercentage": 25.0,
