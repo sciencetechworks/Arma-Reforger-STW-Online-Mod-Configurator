@@ -17,6 +17,7 @@
   "sleepGraceSeconds": 90,
   "enablePatrols": true,
   "enableSpecialForces": true,
+  "specialForcesPatrolChancePercent": 25,
   "maximumPatrols": 2,
   "patrolUnitsMinimum": 4,
   "patrolUnitsMaximum": 6,
