@@ -60,6 +60,11 @@
     "name": "STWBasesCratesIntegrationConfig.json"
   },
   {
+    "path": "STW/BlowUpMission/STWBlowUpMissionConfig.json",
+    "folder": "BlowUpMission",
+    "name": "STWBlowUpMissionConfig.json"
+  },
+  {
     "path": "STW/Boats/STWBoatsConfig.json",
     "folder": "Boats",
     "name": "STWBoatsConfig.json"
