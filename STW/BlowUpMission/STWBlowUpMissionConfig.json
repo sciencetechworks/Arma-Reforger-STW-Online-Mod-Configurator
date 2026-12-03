@@ -1,14 +1,31 @@
 {
   "enabled": true,
   "markersEnabled": true,
+  "showVehicleTargetMarkers": true,
+  "vehicleTargetMarkerZoomThreshold": 1.5,
   "missionFactions": [
-    "RHS_AFRF"
+    "US",
+    "USSR",
+    "RHS_USAF",
+    "RHS_AFRF",
+    "FFAA"
   ],
-  "maximumVehicleTargets": 6,
+  "maximumVehicleTargets": 5,
+  "minimumVehicleTargets": 1,
   "maximumFixedTargets": 3,
+  "minimumFixedTargets": 1,
   "vehicleMissionChancePercent": 65,
   "allowMixedCivilianMilitaryVehicles": false,
   "scatterVehicleTargets": false,
+  "spawnAmbientParkedVehicles": true,
+  "ambientParkedVehicleMinimum": 2,
+  "ambientParkedVehicleMaximum": 6,
+  "ambientParkedVehicleSpacingMeters": 8,
+  "missionRadiusMinimumMeters": 25,
+  "missionRadiusMaximumMeters": 80,
+  "targetScatterRadiusMeters": 55,
+  "vehiclePlacementRetryCount": 12,
+  "vehiclePlacementSearchRadiusMeters": 400,
   "radarOutsideSettlementDistanceMeters": 350,
   "vehicleRowSpacingMeters": 8,
   "sleepWakeEnabled": true,
@@ -20,10 +37,12 @@
   "specialForcesPatrolChancePercent": 25,
   "maximumPatrols": 2,
   "patrolUnitsMinimum": 4,
-  "patrolUnitsMaximum": 6,
+  "patrolUnitsMaximum": 8,
   "patrolRadiusMeters": 250,
+  "patrolRadiusMinimumMeters": 150,
+  "patrolRadiusMaximumMeters": 350,
   "specialistChance": 0.15000000596046448,
   "antiTankSpecialistChance": 0.5,
   "generateTowerShooters": false,
-  "maximumTowerShooters": 2
+  "maximumTowerShooters": 4
 }
