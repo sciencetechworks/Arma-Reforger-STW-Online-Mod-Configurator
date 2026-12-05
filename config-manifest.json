@@ -1,8 +1,18 @@
 [
   {
+    "path": "STW/Armored/STWArmoredBubbleConfig.json",
+    "folder": "Armored",
+    "name": "STWArmoredBubbleConfig.json"
+  },
+  {
     "path": "STW/AntiAir/AutoPairs/STWAntiAirPairAutoConfig.json",
     "folder": "AntiAir/AutoPairs",
     "name": "STWAntiAirPairAutoConfig.json"
+  },
+  {
+    "path": "STW/LightVehicles/STWLightVehiclesBubbleConfig.json",
+    "folder": "LightVehicles",
+    "name": "STWLightVehiclesBubbleConfig.json"
   },
   {
     "path": "STW/AntiAir/StructuralOverwatch/STWAntiAirStructuralOverwatchConfig.json",
