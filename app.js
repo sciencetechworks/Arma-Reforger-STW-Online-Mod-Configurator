@@ -1,5 +1,11 @@
 const cacheBust = () => `v=${Date.now()}`;
 const manifestUrl = () => `config-manifest.json?${cacheBust()}`;
+const EXCLUDED_PROJECTS = new Set(['CombatHelipads', 'Clothes', 'Weapons', 'Mines']);
+const isExcludedPath = (path) => {
+  const parts = String(path).replace(/\\/g, '/').split('/');
+  return parts[0] === 'STW' && EXCLUDED_PROJECTS.has(parts[1]);
+};
+const filterConfiguredFiles = (files) => files.filter(file => !isExcludedPath(file.path));
 async function fetchFresh(url){
   const separator = url.includes('?') ? '&' : '?';
   const response = await fetch(`${url}${separator}${cacheBust()}`, {cache:'no-store'});
@@ -1115,7 +1121,7 @@ function flatten(value, prefix='', out=[]) { if (value && typeof value==='object
 function buildEnumOptions(){const collected=new Map();const collect=(value,key='')=>{if(Array.isArray(value)){value.forEach(v=>collect(v,key));return}if(value&&typeof value==='object'){Object.entries(value).forEach(([k,v])=>collect(v,k));return}if(typeof value==='string'&&value.length<=40){const list=collected.get(key)||[];if(!list.includes(value))list.push(value);collected.set(key,list)}};state.values.forEach(value=>collect(value));state.enumOptions=new Map([...collected].filter(([,values])=>values.length>=2&&values.length<=12&&values.every(v=>v.length<=32)))}
 function optionsFor(label,value){const options=state.enumOptions.get(label)||[];return options.includes(value)?options:null;}
 function setAt(obj, path, value){const keys=path.split('.');let ref=obj;keys.slice(0,-1).forEach(k=>{ref=ref[k]});ref[keys[keys.length-1]]=value;}
-function render(){
+function render(){state.files=filterConfiguredFiles(state.files);
   const files=state.files.filter(f=>!state.filter || (f.name+' '+f.folder).toLowerCase().includes(state.filter.toLowerCase()));
   const groups=[...new Set(files.map(f=>f.folder.split('/')[0]))];
   $('#moduleCount').textContent=state.files.length; $('#folderCount').textContent=groups.length; $('#fileCount').textContent=state.files.length; $('#summaryFileCount').textContent=state.files.length; $('#summarySelected').textContent=state.selected?'1':'0'; document.querySelector('.hero-badge span').textContent=state.files.length;
