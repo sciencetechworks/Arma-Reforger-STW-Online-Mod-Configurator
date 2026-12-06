@@ -403,5 +403,35 @@
     "path": "STW/Zombies/STWZombiesConfig.json",
     "folder": "Zombies",
     "name": "STWZombiesConfig.json"
+  },
+  {
+    "path": "STW/Armored/STWArmoredPassengerConfig.json",
+    "folder": "Armored",
+    "name": "STWArmoredPassengerConfig.json"
+  },
+  {
+    "path": "STW/DivideAndConquer/DivideAndConquerFactionMapping.json",
+    "folder": "DivideAndConquer",
+    "name": "DivideAndConquerFactionMapping.json"
+  },
+  {
+    "path": "STW/LightVehicles/STWLightVehiclesPassengerConfig.json",
+    "folder": "LightVehicles",
+    "name": "STWLightVehiclesPassengerConfig.json"
+  },
+  {
+    "path": "STW/Tanks/STWTanksBubbleConfig.json",
+    "folder": "Tanks",
+    "name": "STWTanksBubbleConfig.json"
+  },
+  {
+    "path": "STW/Trucks/STWTrucksPassengerConfig.json",
+    "folder": "Trucks",
+    "name": "STWTrucksPassengerConfig.json"
+  },
+  {
+    "path": "STW/Trucks/STWVehicleBubbleConfig.json",
+    "folder": "Trucks",
+    "name": "STWVehicleBubbleConfig.json"
   }
 ]
