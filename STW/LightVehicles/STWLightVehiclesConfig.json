@@ -1,8 +1,5 @@
 {
     "version": 15,
-    "vehicleSystemScheme": "PLAYER_BUBBLE",
-    "playerBubbleRadiusMeters": 450.0,
-    "playerBubblePoolSize": 4,
     "playerBubbleUpdateSeconds": 5.0,
     "cachedCircuitPlayerMigrationEnabled": true,
     "cachedCircuitPlayerMigrationIntervalSeconds": 300.0,
