@@ -6,7 +6,7 @@
     "contactRetentionSeconds": 75.0,
     "staleGraceSeconds": 120.0,
     "baseRadiusMeters": 900.0,
-    "minimumRadiusMeters": 900.0,
+    "minimumRadiusMeters": 200.0,
     "maximumRadiusMeters": 1200.0,
     "dispersionMultiplier": 1.0,
     "maximumActiveZones": 2,
