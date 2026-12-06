@@ -120,11 +120,6 @@
     "name": "STWCombatKnowledgeConfig.json"
   },
   {
-    "path": "STW/CombatZone/STWCombatZoneConfig.json",
-    "folder": "CombatZone",
-    "name": "STWCombatZoneConfig.json"
-  },
-  {
     "path": "STW/Comeback/STWComebackConfiguration.json",
     "folder": "Comeback",
     "name": "STWComebackConfiguration.json"
