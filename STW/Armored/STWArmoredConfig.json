@@ -3,7 +3,6 @@
     "enableNotificationMessages": false,
     "enableChatMessages": true,
     "enableSoundMessages": true,
-    "showOwnCombatRequestMarkers": false,
     "showAllCombatRequestMarkers": false,
     "targetUSArmoredCount": 2,
     "targetUSSRArmoredCount": 4,

@@ -28,7 +28,6 @@
     "aiGroupRecoveryLimit": 3,
     "aiGroupRecoveryCooldownSeconds": 10.0,
     "enableSupportRailTransit": true,
-    "trustTrackedDriverForRoute": true,
     "supportRailTransitSpeedKph": 42.0,
     "supportRailTransitTickSeconds": 0.10000000149011612,
     "supportRailPlayerExclusionMeters": 150.0,
@@ -70,7 +69,6 @@
         "CIV",
         "FIA"
     ],
-    "combatSupportDiagnostics": false,
     "preferredUSFactionKeys": [
         "US",
         "RHS_USAF",
