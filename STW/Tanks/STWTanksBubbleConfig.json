@@ -14,5 +14,5 @@
   "returnWatchdogSeconds": 120,
   "supportArrivalRadiusMeters": 75,
   "protectPlayerOccupants": true,
-  "diagnosticsEnabled": false
+  "diagnosticsEnabled": true
 }
