@@ -1,0 +1,8 @@
+{
+    "baseHexagonAlpha": 12,
+    "occupiedHexagonAlpha": 56,
+    "confrontationHexagonAlpha": 128,
+    "reinforcementHexagonAlpha": 160,
+    "normalBorderAlpha": 64,
+    "frontBorderAlpha": 0
+}

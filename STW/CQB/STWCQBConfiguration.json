@@ -1,9 +1,10 @@
 {
     "version": 15,
     "enabled": true,
+    "diagnosticsEnabled": true,
     "dormantStartEnabled": true,
     "dormantStartPrewarmDistanceMeters": 1200.0,
-    "densityProfile": "HIGH",
+    "densityProfile": "MEDIUM",
     "minimumEligibleBuildings": 6,
     "minimumFallbackBuildings": 2,
     "minimumBuildingWidthMeters": 3.0,
@@ -65,33 +66,37 @@
     "factionBalanceIntervalSeconds": 180,
     "factionSpawnPercentages": [
         {
-            "factionKey": "US",
+            "factionKey": "FFAA",
             "percentage": 0.0
         },
         {
             "factionKey": "USSR",
-            "percentage": 0.0
+            "percentage": 95.0
         },
         {
-            "factionKey": "RHS_USAF",
+            "factionKey": "US",
             "percentage": 5.0
         },
         {
+            "factionKey": "RHS_USAF",
+            "percentage": 0.0
+        },
+        {
             "factionKey": "RHS_AFRF",
-            "percentage": 95.0
+            "percentage": 0.0
         }
     ],
     "useNightVision": true,
     "aiSkill": 0.6499999761581421,
     "specialistChance": 0.15000000596046449,
     "preferredUSFactionKeys": [
-        "RHS_USAF"
+        "US"
     ],
     "preferredUSSRFactionKeys": [
-        "RHS_AFRF"
+        "USSR"
     ],
     "optionalFactionKeys": [],
-    "showLocationMarkers": true,
+    "showLocationMarkers": false,
     "enableChatMessages": true,
     "enableNotificationMessages": true,
     "excludeAirports": false,

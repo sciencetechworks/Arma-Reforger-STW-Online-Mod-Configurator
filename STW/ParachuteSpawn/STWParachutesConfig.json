@@ -1,5 +1,6 @@
 {
-    "Version": 9,
+    "DiagnosticsEnabled": true,
+    "Version": 10,
     "EnableSoundMessages": true,
     "Enabled": true,
     "EnableMarkerRequests": true,
@@ -19,6 +20,7 @@
         "USSR",
         "FIA",
         "RHS_USAF",
-        "RHS_AFRF"
+        "RHS_AFRF",
+        "FFAA"
     ]
 }

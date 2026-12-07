@@ -6,14 +6,15 @@
     "persistenceRestoreInitialDelaySeconds": 0,
     "persistenceRestoreBatchSize": 5,
     "persistenceRestoreBatchDelayMilliseconds": 250,
-    "maximumActivePosts": 8,
-    "maximumGeneratedSoldiers": 30,
+    "maximumActivePosts": 1,
+    "maximumGeneratedSoldiers": 1,
     "sharedPostResourceRadiusMeters": 25.0,
     "markerVisibility": 2,
     "markerZoomThreshold": 1.5,
     "useRandomOffsetForPublicMarkers": false,
     "maximumPublicMarkerOffsetMeters": 250.0,
     "debugLogging": false,
+    "diagnosticsEnabled": true,
     "enableChatMessages": true,
     "enableNotificationMessages": false,
     "enableSoundMessages": true,
@@ -26,11 +27,6 @@
     "mortarCombatSupportQueueTimeoutSeconds": 600,
     "gameMasterFactions": [
         "US",
-        "USSR",
-        "FIA",
-        "RHS_USAF",
-        "RHS_AFRF",
-        "RHS_ION",
-        "PLASTICBANDIT"
+        "USSR"
     ]
 }

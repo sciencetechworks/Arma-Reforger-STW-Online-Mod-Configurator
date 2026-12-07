@@ -13,9 +13,9 @@
     "defaultUSHelicopterModel": "RANDOM",
     "defaultUSSRHelicopterModel": "RANDOM",
     "sortieDurationMinutes": 120,
-    "maxActiveHelicopters": 2,
-    "maxActiveHelicoptersPerFaction": 1,
-    "maxConcurrentSorties": 2,
+    "maxActiveHelicopters": 3,
+    "maxActiveHelicoptersPerFaction": 2,
+    "maxConcurrentSorties": 3,
     "automaticSortieTurnaroundMinimumMinutes": 2,
     "automaticSortieTurnaroundMaximumMinutes": 15,
     "automaticRoutePointCount": 8,
@@ -58,7 +58,7 @@
     "repairTargetHealthPercent": 100.0,
     "repairDelayBaseSeconds": 30,
     "repairDelaySecondsPerDamagePercent": 3.0,
-    "repairDelayMaximumSeconds": 300,
+    "repairDelayMaximumSeconds": 900,
     "enableDestroyedHelicopterReplacement": true,
     "destroyedHelicopterRespawnCooldownMinutes": 10,
     "automaticGenerationEnabled": true,
@@ -67,20 +67,20 @@
     "automaticGenerationConfigurationVersion": 2,
     "automaticQuotaConfigurationVersion": 1,
     "enabledFactionKeys": [
-        "RHS_USAF",
-        "RHS_AFRF"
+        "US",
+        "USSR"
     ],
     "automaticHelipadQuotas": [
         {
-            "factionKey": "RHS_USAF",
+            "factionKey": "US",
             "automaticHelipadCount": 1
         },
         {
-            "factionKey": "RHS_AFRF",
-            "automaticHelipadCount": 1
+            "factionKey": "USSR",
+            "automaticHelipadCount": 2
         }
     ],
-    "maximumAutomaticHelipads": 2,
+    "maximumAutomaticHelipads": 3,
     "automaticMinimumDefendingPatrols": 1,
     "automaticMaximumDefendingPatrols": 1,
     "automaticGenerationInitialDelaySeconds": 20,

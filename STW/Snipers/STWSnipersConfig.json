@@ -3,9 +3,10 @@
     "enableChatMessages": true,
     "camouflage": "RANDOM",
     "camouflageAllowlist": [
+        "Winter",
+        "Summer",
         "Desert",
         "Forest",
-        "Summer",
         "Spring",
         "Autumn"
     ],

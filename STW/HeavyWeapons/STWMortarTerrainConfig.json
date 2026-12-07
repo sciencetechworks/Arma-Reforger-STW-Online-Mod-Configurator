@@ -3,32 +3,20 @@
     "terrainMortarPlacementEnabled": false,
     "terrainMortarFactionQuotas": [
         {
-            "factionKey": "RHS_USAF",
-            "quota": 0
-        },
-        {
-            "factionKey": "RHS_AFRF",
-            "quota": 0
-        },
-        {
             "factionKey": "US",
-            "quota": 10
+            "quota": 2
         },
         {
             "factionKey": "USSR",
-            "quota": 10
+            "quota": 2
         }
     ],
-    "terrainMortarMaximumPosts": 0,
+    "terrainMortarMaximumPosts": 4,
     "terrainMortarCoverageRadiusMeters": 2300.0,
     "terrainMortarDifferentFactionMinimumSeparationMeters": 200.0,
     "terrainMortarSameFactionMinimumSeparationMeters": 75.0,
     "terrainMortarDisabledFactions": [
-        "RHS_USAF",
-        "PLASTICBANDIT",
-        "FIA",
-        "RHS_ION",
-        "USSR"
+        "FIA"
     ],
     "terrainMortarDebugLogging": false
 }

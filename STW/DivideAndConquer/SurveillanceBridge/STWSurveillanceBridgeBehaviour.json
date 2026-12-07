@@ -11,8 +11,8 @@
     "evaluationCooldownSeconds": 30.0,
     "regularParticipantMultiplier": 1.0,
     "stwSniperMultiplier": 0.25,
-    "patrolOwnedWeight": 0.20000000298023225,
-    "patrolFrontlineWeight": 0.7799999713897705,
-    "patrolExplorationWeight": 0.019999999552965165,
+    "patrolOwnedWeight": 0.699999988079071,
+    "patrolFrontlineWeight": 0.25,
+    "patrolExplorationWeight": 0.05000000074505806,
     "directWholeCellSurveillanceFallback": false
 }

@@ -2,10 +2,10 @@
     "version": 1,
     "automaticPopulationEnabled": false,
     "runtimeReconciliationSeconds": 90,
-    "machineGunPostChancePercent": 33,
-    "mortarPostChancePercent": 33,
+    "machineGunPostChancePercent": 25,
+    "mortarPostChancePercent": 25,
     "minimumSoldiersPerPost": 1,
-    "maximumSoldiersPerPost": 3,
+    "maximumSoldiersPerPost": 2,
     "factionExclusionRadiusMeters": 500.0,
     "arsenalDistanceMinMeters": 1.0,
     "arsenalDistanceMaxMeters": 1.5,
@@ -14,26 +14,22 @@
     "enableGuardDefendActivity": false,
     "machineGunFactionWeights": [
         {
-            "factionKey": "RHS_AFRF",
-            "weight": 100
+            "factionKey": "US",
+            "weight": 50
+        },
+        {
+            "factionKey": "USSR",
+            "weight": 50
         }
     ],
     "mortarFactionWeights": [
         {
-            "factionKey": "RHS_AFRF",
-            "weight": 70
-        },
-        {
-            "factionKey": "RHS_USAF",
-            "weight": 10
-        },
-        {
             "factionKey": "US",
-            "weight": 10
+            "weight": 50
         },
         {
             "factionKey": "USSR",
-            "weight": 10
+            "weight": 50
         }
     ]
 }

@@ -44,7 +44,7 @@
     "debugRouteOverlayRefreshSeconds": 30.0,
     "debugRouteHistorySamples": 12,
     "enabledFactionKeys": [
-        "RHS_AFRF",
-        "FFAA"
+        "US",
+        "USSR"
     ]
 }

@@ -1,245 +1,273 @@
 {
-  "Version": 12,
-  "Enabled": true,
-  "ForcePlayableFactions": true,
-  "RestrictPlayableFactionsToConfigured": true,
-  "GenerateArsenals": true,
-  "GenerateMarkers": true,
-  "PersistenceEnabled": true,
-  "GenerationStartupDelaySeconds": 15,
-  "GenerationRevision": 1,
-  "Factions": [
-    {
-      "Enabled": false,
-      "factionKey": "RHS_USAF",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 3,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "0CAE96554C7FEB3D",
-        "MinimumSeparation": 200,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
+    "DiagnosticsEnabled": true,
+    "Version": 12,
+    "Enabled": true,
+    "ForcePlayableFactions": true,
+    "RestrictPlayableFactionsToConfigured": true,
+    "GenerateArsenals": true,
+    "GenerateMarkers": true,
+    "PersistenceEnabled": true,
+    "GenerationStartupDelaySeconds": 15,
+    "GenerationRevision": 1,
+    "Factions": [
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "3970981B94D3F882",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
+            "Enabled": false,
+            "factionKey": "RHS_USAF",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{F6FF3E7E4523B935}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_RHS_USAF.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{D08B7DDA73A6A8C3}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_USAF.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                },
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{D08B7DDA73A6A8C3}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_USAF.et",
+                    "MinimumDistance": 7.0,
+                    "MaximumDistance": 10.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 7
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
         },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "45C675ED3CFBBEC5",
-          "MinimumDistance": 7,
-          "MaximumDistance": 10
-        }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 7
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    },
-    {
-      "Enabled": false,
-      "factionKey": "RHS_ION",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 3,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "F6678644B017C54D",
-        "MinimumSeparation": 200,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
-        {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "691477161637ECDB",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
+            "Enabled": false,
+            "factionKey": "RHS_ION",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{0094A5833962C246}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_RHS_ION.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{9F3E52D551516DC8}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_ION.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                },
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{9F3E52D551516DC8}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_ION.et",
+                    "MinimumDistance": 7.0,
+                    "MaximumDistance": 10.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 9
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
         },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "45C675ED3CFBBEC5",
-          "MinimumDistance": 7,
-          "MaximumDistance": 10
-        }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 9
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    },
-    {
-      "Enabled": true,
-      "factionKey": "RHS_AFRF",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 6,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "E86B0E337506B044",
-        "MinimumSeparation": 1500,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
-        {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "FB95D1B918E908A9",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
+            "Enabled": false,
+            "factionKey": "RHS_AFRF",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{512202FD7BEBE16E}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_RHS_AFRF.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{775641594D6EF098}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_AFRF.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                },
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{775641594D6EF098}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_RHS_AFRF.et",
+                    "MinimumDistance": 7.0,
+                    "MaximumDistance": 10.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 3
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
         },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "AD59EDEAA26CE792",
-          "MinimumDistance": 7,
-          "MaximumDistance": 10
-        }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 3
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    },
-    {
-      "Enabled": true,
-      "factionKey": "US",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 6,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "5A2220DD0C16958B",
-        "MinimumSeparation": 1500,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
-        {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "45C675ED3CFBBEC5",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
+            "Enabled": true,
+            "factionKey": "US",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{D3E99FA28C797E07}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_US.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{1B1BEBB642BD660E}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_US.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 7
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
         },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "3970981B94D3F882",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
-        }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 7
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    },
-    {
-      "Enabled": false,
-      "factionKey": "USSR",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 3,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "4FEA25583D0975F7",
-        "MinimumSeparation": 200,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
+            "Enabled": true,
+            "factionKey": "FFAA",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{2E1260E66F6D0C36}PrefabsEditable/SpawnPoints/E_SpawnPoint_ES.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{8311484A87685DC0}Prefabs/Props/Military/Compositions/ES/ArsenalBox_FFAA_01.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 7
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
+        },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "AD59EDEAA26CE792",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
-        }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 3
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    },
-    {
-      "Enabled": false,
-      "factionKey": "FIA",
-      "SpawnPoint": {
-        "Enabled": true,
-        "Count": 3,
-        "Strategy": "MILITARY_POI",
-        "Prefab": "2B1758F237E4820E",
-        "MinimumSeparation": 200,
-        "MinimumHostileSeparation": 300,
-        "MaximumSlopeDegrees": 12,
-        "MaximumPlacementAttempts": 300
-      },
-      "Arsenals": [
+            "Enabled": true,
+            "factionKey": "USSR",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{E57D59F186AEC839}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_USSR.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{09126064BD808077}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_USSR.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 3
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
+        },
         {
-          "Enabled": true,
-          "SpawnProbabilityPercent": 100,
-          "Prefab": "B53B98CEA2D72735",
-          "MinimumDistance": 3,
-          "MaximumDistance": 6
+            "Enabled": false,
+            "factionKey": "FIA",
+            "SpawnPoint": {
+                "Enabled": true,
+                "Count": 6,
+                "Strategy": "MILITARY_POI",
+                "Prefab": "{C6C4EFD3905295EE}PrefabsEditable/STW/Bases/SpawnPoints/E_STW_SpawnPoint_FIA.et",
+                "MinimumSeparation": 200.0,
+                "MinimumHostileSeparation": 300.0,
+                "MaximumSlopeDegrees": 12.0,
+                "MaximumPlacementAttempts": 300
+            },
+            "Arsenals": [
+                {
+                    "Enabled": true,
+                    "SpawnProbabilityPercent": 100,
+                    "Prefab": "{8A29D042DF9110B2}PrefabsEditable/STW/Bases/Arsenals/E_STW_Arsenal_FIA.et",
+                    "MinimumDistance": 3.0,
+                    "MaximumDistance": 6.0
+                }
+            ],
+            "Marker": {
+                "Enabled": true,
+                "FactionOnly": true,
+                "Text": "Base",
+                "MarkerColor": 6
+            },
+            "InitialGroups": {
+                "Enabled": true,
+                "Count": 3,
+                "Role": "NONE"
+            }
         }
-      ],
-      "Marker": {
-        "Enabled": true,
-        "FactionOnly": true,
-        "Text": "Base",
-        "MarkerColor": 6
-      },
-      "InitialGroups": {
-        "Enabled": true,
-        "Count": 3,
-        "Role": "NONE"
-      }
-    }
-  ]
+    ]
 }

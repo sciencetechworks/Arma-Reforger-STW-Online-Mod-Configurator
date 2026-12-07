@@ -1,11 +1,15 @@
 {
     "version": 9,
+    "vehicleSystemScheme": "PLAYER_BUBBLE",
+    "playerBubbleRadiusMeters": 450.0,
+    "playerBubblePoolSize": 4,
     "enableNotificationMessages": false,
     "enableChatMessages": true,
     "enableSoundMessages": true,
+    "showOwnCombatRequestMarkers": false,
     "showAllCombatRequestMarkers": false,
     "targetUSArmoredCount": 2,
-    "targetUSSRArmoredCount": 4,
+    "targetUSSRArmoredCount": 2,
     "minimumArmoredSeparation": 500.0,
     "maximumTerrainSlopeDegrees": 8.0,
     "terrainSampleDistance": 6.0,
@@ -19,8 +23,9 @@
     "onRoadAlignedProbability": 0.8799999952316284,
     "nearRoadAlignedProbability": 0.6000000238418579,
     "nearRoadPerpendicularProbability": 0.30000001192092898,
-    "showArmoredMarkers": false,
-    "combatSupportDiagnostics": true,
+    "showArmoredMarkers": true,
+    "combatSupportDiagnostics": false,
+    "diagnosticsEnabled": true,
     "enableCombatSupportRailTransit": true,
     "combatSupportRailSpeedMetersPerSecond": 18.0,
     "combatSupportRailUpdateMilliseconds": 100,
@@ -34,16 +39,13 @@
     "usePreciseArmoredMarkerPositions": false,
     "maximumArmoredMarkerOffset": 250.0,
     "markerZoomThreshold": 1.5,
-    "generationDelaySeconds": 10,
-    "crewAbsenceRecoverySeconds": 300.0,
+    "generationDelaySeconds": 180,
+    "crewAbsenceRecoverySeconds": 30.0,
     "vehicleMaintenanceIntervalSeconds": 600.0,
     "preferredUSFactionKeys": [
-        "RHS_USAF",
-        "US",
-		"FFAA"
+        "US"
     ],
     "preferredUSSRFactionKeys": [
-        "RHS_AFRF",
         "USSR"
     ]
 }

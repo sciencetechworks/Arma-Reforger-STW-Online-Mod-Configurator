@@ -1,4 +1,5 @@
 {
+    "diagnosticsEnabled": true,
     "configurationVersion": 4,
     "enabled": true,
     "localTestMode": false,
@@ -10,9 +11,9 @@
     "flightSpeedMetersPerSecond": 12.0,
     "scanSectorSizeMeters": 250.0,
     "detectionRadiusMeters": 600.0,
-    "ignoreVegetationOcclusion": false,
-    "orbitRadiusMeters": 30.0,
-    "flightHeightMeters": 10.0,
+    "ignoreVegetationOcclusion": true,
+    "orbitRadiusMeters": 80.0,
+    "flightHeightMeters": 15.0,
     "searchLightEnabled": true,
     "searchLightRadiusMeters": 40.0,
     "searchLightConeAngleDegrees": 25.0,

@@ -1,8 +1,9 @@
 {
+    "diagnosticsEnabled": true,
     "version": 1,
     "structuralOverwatchSubSystemEnabled": true,
     "structuralOverwatchUseEnabled": true,
-    "structuralPositionsPreferabilityProbabilityPercent": 90.0,
+    "structuralPositionsPreferabilityProbabilityPercent": 10.0,
     "structuralAmbushModeEnabled": true,
     "structuralAmbushMinimumDestinationDistanceKilometers": 1.0,
     "structuralScanTileSizeMeters": 500.0,
@@ -23,16 +24,13 @@
         "Infrastructure/Bridges/",
         "Structures/Walls/"
     ],
-    "structuralDiagnosticPrefabPathFragments": [
-        "Buildings",
-        "Military"
-    ],
+    "structuralDiagnosticPrefabPathFragments": [],
     "structuralTopSurfaceToleranceMeters": 0.75,
     "structuralPairSurfaceToleranceMeters": 0.75,
     "structuralScoreBonus": 2.0,
-    "structuralDiagnosticsEnabled": true,
-    "structuralVerboseDiagnosticsEnabled": true,
-    "structuralAcceptedCandidateDiagnosticsEnabled": true,
+    "structuralDiagnosticsEnabled": false,
+    "structuralVerboseDiagnosticsEnabled": false,
+    "structuralAcceptedCandidateDiagnosticsEnabled": false,
     "structuralAcceptedCandidateDiagnosticLimit": 80,
-    "structuralQueryCheckpointsEnabled": true
+    "structuralQueryCheckpointsEnabled": false
 }

@@ -1,4 +1,5 @@
 {
+    "diagnosticsEnabled": true,
     "signature": "STW_CRATES_CONFIG",
     "version": 1,
     "persistenceEnabled": true,

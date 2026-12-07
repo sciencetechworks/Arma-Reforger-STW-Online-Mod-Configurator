@@ -25046,6 +25046,753 @@
             "itemMode": "WEAPON",
             "supplyCost": 10,
             "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{6A4FBC3F574FFABB}Prefabs/Weapons/Handguns/USP/Handgun_USP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "PISTOL",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{FC79B6B72DEBF89D}Prefabs/Weapons/Rifles/NKG36/FFAA_G36E.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{B5C6C5A84DD7C05F}Prefabs/Weapons/Rifles/NKG36/FFAA_G36KE.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{24D1DF765462E6C1}Prefabs/Weapons/Rifles/NKG36/FFAA_G36C.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{F2AB197A205EFF9C}Prefabs/Weapons/Rifles/NKG36/FFAA_AG36E.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON_VARIANTS",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{99AD1E7414623AA5}Prefabs/Weapons/Rifles/NK416/FFAA_416A514.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON_VARIANTS",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{4478880504EBE5AC}Prefabs/Weapons/Rifles/NK416/FFAA_416A514_tan.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "WEAPON_VARIANTS",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{4B22A6292C00BFA7}Prefabs/Weapons/MachineGuns/FFAA_MG4/FFAA_MG4.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{EB71FBCEE9E8935D}Prefabs/Weapons/MachineGuns/FFAA_Minimi/FFAA_Minimi556.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{3A8F9E7956E795A3}Prefabs/Weapons/MachineGuns/FFAA_MG3/FFAA_MG3.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{39FC8ABA86604623}Prefabs/Weapons/Rifles/NKG28/G28_Picatinny.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "SNIPER_RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{C6AA6A74A15E2810}Prefabs/Weapons/Rifles/NKG28/G28_Patrol.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "SNIPER_RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{2A63C6AB129DF746}Prefabs/Weapons/BoltRifles/M95/M95.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "SNIPER_RIFLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{A47192B095F0D410}Prefabs/Weapons/Launchers/C90/FFAA_C90_AM.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "ROCKET_LAUNCHER",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E5C742E8F19EFBDC}Prefabs/Weapons/Launchers/C90/FFAA_C90_BK.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "ROCKET_LAUNCHER",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{5C1FE156D07920EF}Prefabs/Weapons/Launchers/C90/FFAA_C90_RB.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "ROCKET_LAUNCHER",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{1697954CDB6776B5}Prefabs/Weapons/Ammo/FFAA_Ammo_Grenade_Marker_M714.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{146E53CBFC1B4286}Prefabs/Weapons/Magazines/Magazine_9x19_USP_15rnd_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "PISTOL",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{70AEAB701EBAFAAE}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{8655C79D5FCC526C}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{5B6274E8F01198E1}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855A1_M856_Last_5Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{FC99D88CCB55B02E}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{55E7014DBE5AD591}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M995_AP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{9D2CD4F63EB50193}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_4ball_1Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{CD648F5300867540}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{F6FD8D976755B6D5}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "MACHINE_GUN",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E1A0B7C3EBDB52BF}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M61_AP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{189806445C7D7C45}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M62_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{CF66D006DC8D9FC2}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_SpecialBall.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{5399F7EBE08D943E}Prefabs/Weapons/Magazines/Magazine_127x99_M95_5rnd_Ball.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{90E7E10C0D9E0651}Prefabs/Weapons/Magazines/Magazine_127x99_M95_5rnd_Tracer.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{DFACEBEB43D41F5D}Prefabs/Weapons/Magazines/Magazine_127x99_M95_5rnd_AP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{BD97BF34FDB6A0BF}Prefabs/Weapons/Magazines/Magazine_127x99_M95_5rnd_APIT.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "RIFLE",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{8F13DBAD772FA678}Prefabs/Weapons/Magazines/Box_40x53_Lag40_32rnd_HEDP.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "EXPLOSIVES",
+            "itemMode": "AMMUNITION",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{A7BE60CD5E8BF0FA}Prefabs/Weapons/Attachments/Optics/Romeo4T/FFAA_Romeo4T.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{413FB9C16B4423F0}Prefabs/Weapons/Attachments/Optics/Eutech552/FFAA_Eutech552.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{15CDF770A4C07E49}Prefabs/Weapons/Attachments/Optics/ACOG/FFAA_TA31RCO.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{C5AC8964CB396061}Prefabs/Weapons/Attachments/Optics/ACOG/FFAA_TA01NSN.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{0C6CEEEBCFE86027}Prefabs/Weapons/Attachments/Optics/LeopoldMk4/LeopoldMk4.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{28BF94BCDFF244F1}Prefabs/Weapons/Attachments/Flashlight/FFAA_FlashLight_Modlaite.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{092375E8F14C2312}Prefabs/Weapons/Attachments/Flashlight/FFAA_FlashLight_Modlaite_Short.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{39E930186CA83AD4}Prefabs/Weapons/Attachments/Flashlight/FFAA_FlashLight_EnforceWMLx.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{AA2FF13759535826}Prefabs/Weapons/Attachments/Flashlight/FFAA_FlashLight_EnforceWMLx_tan.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{3082E02DAE534DBC}Prefabs/Weapons/Attachments/Muzzle/BocachaG36/FFAA_Muzzle_G36_4ProngL.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{A806402CC725E64E}Prefabs/Weapons/Attachments/Muzzle/BocachaG36/FFAA_Muzzle_G36_4ProngS.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{7DC1F6CCC96E528E}Prefabs/Weapons/Attachments/Muzzle/BocachaG36/FFAA_Muzzle_G36_Birdcage.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{A210079F3FC55701}Prefabs/Weapons/Attachments/Muzzle/BocachaG36/FFAA_Muzzle_G36_Jmac.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{6FDFD23849750E7E}Prefabs/Weapons/Attachments/Muzzle/BocachaSF556/FFAA_BocachaSF556.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E279804A4DDC0F2C}Prefabs/Weapons/Attachments/Muzzle/Suppressor_556/FFAA_Suppressor_556_BoT.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{167A6785BDADD3D2}Prefabs/Weapons/Attachments/Muzzle/Suppressor_556/FFAA_Suppressor_556_RDS.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E184690251F6EB85}Prefabs/Weapons/Attachments/Muzzle/Suppressor_762/Suppressor_G28.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{D2778E15C3F22B73}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_E.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{C170AC80DF3C75F4}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_E_Rail.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{9CE60CE2EB7D4F5C}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_E_BT.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{94BA9898D5CA4950}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_E_Key.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{7B1A8D04707831CB}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_KE_BT.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{069C2C5092553706}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_KE_Key.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{0ADFE7D4BA7B3530}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_C.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{89ACAC79875CA852}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_C_BT.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{B3E4FCA5C36418F3}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_C_Key.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E5A732DBF617AC2C}Prefabs/Weapons/Attachments/Stocks/Stock_G36/FFAA_Stock_G36_Skeleton.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{620B811022A88F70}Prefabs/Weapons/Attachments/Stocks/Stock_G36/FFAA_Stock_G36_IDZ.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{D4F37C91C6626A52}Prefabs/Weapons/Attachments/Stocks/Stock_G36/FFAA_Stock_G36_CV.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{88C519DEA84AF97C}Prefabs/Weapons/Attachments/Optics/G36/FFAA_Optic_G36E.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{6633E3367DD5BB87}Prefabs/Weapons/Attachments/Optics/G36/FFAA_Rail_G36_Low.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{E4E5EB66AB4C5105}Prefabs/Weapons/Attachments/Optics/G36/FFAA_Rail_G36_C.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{4796659610CD3AD1}Prefabs/Weapons/Attachments/Grips/FFAA_Grip_MOERVG.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{81CDB724C16FD999}Prefabs/Weapons/Attachments/Stocks/Stock_Minimi/FFAA_Stock_Minimi_Reg.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{8FB579D234B13823}Prefabs/Weapons/Attachments/Stocks/Stock_Minimi/FFAA_Stock_Minimi_Paratrooper.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{D9AFB148BCB6878F}Prefabs/Weapons/Attachments/Stocks/Stock_G28/Stock_G28.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{B1E365A4895EBAD2}Prefabs/Weapons/Attachments/Stocks/Stock_G28/Stock_G28E2.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "WEAPON_ATTACHMENT",
+            "itemMode": "ATTACHMENT",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{78279E73AE55F0EE}Prefabs/Weapons/Grenades/Grenade_Alhambra_M2_Def.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "LETHAL_THROWABLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{68C3BA0BA1D6FED8}Prefabs/Props/Military/AmmoBoxes/AmmoBox_Cylinder_Alhambra.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "LETHAL_THROWABLE",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
+        },
+        {
+            "prefab": "{265BD216828A6545}Prefabs/Weapons/Explosives/Explosive Charge/OTAC_GEAR_EXPLOSIVE_SLAPCHARGE_BLACK_BASE.et",
+            "enabled": true,
+            "manualFallback": false,
+            "itemType": "EXPLOSIVES",
+            "itemMode": "WEAPON",
+            "supplyCost": 10,
+            "disabledFactionKeys": []
         }
     ]
 }

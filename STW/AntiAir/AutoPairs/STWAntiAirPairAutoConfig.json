@@ -9,8 +9,8 @@
     "terrainFlatnessScoreMultiplier": 2.0,
     "maximumCachedCandidates": 160,
     "initialPairSearchRadiusMeters": 350.0,
-    "maximumActivePairsPerFaction": 2,
-    "maximumInitialPairsTotal": 4,
+    "maximumActivePairsPerFaction": 1,
+    "maximumInitialPairsTotal": 2,
     "destroyedPairRespawnMinimumMinutes": 30.0,
     "destroyedPairRespawnMaximumMinutes": 60.0,
     "pairSpawnExclusionRadiusMeters": 350.0,
@@ -30,10 +30,11 @@
     "intelligenceMarkerLifetimeMinutes": 150.0,
     "markerZoomThreshold": 1.5,
     "enabledFactionKeys": [
-        "RHS_AFRF",
-        "RHS_USAF"
+        "US",
+        "USSR"
     ],
     "excludedFactionKeys": [
-        "CIV"
+        "CIV",
+        "FIA"
     ]
 }

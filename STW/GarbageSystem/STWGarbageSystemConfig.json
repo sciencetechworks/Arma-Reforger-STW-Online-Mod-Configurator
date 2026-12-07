@@ -1,4 +1,5 @@
 {
+    "diagnosticsEnabled": true,
     "version": 2,
     "destroyedVehicleLifetimeMinutes": 120,
     "deadBodyLifetimeMinutes": 60,
@@ -7,9 +8,9 @@
     "aggressiveDespawnDistanceMeters": 1500,
     "aggressiveLimboRespawnDistanceMeters": 1200,
     "aggressiveAutoActivation": true,
-    "aggressiveAutoActivationPopulation": 200,
+    "aggressiveAutoActivationPopulation": 280,
     "cleanupMaxEntitiesPerFrame": 2,
     "cleanupMaxMillisecondsPerFrame": 0.5,
     "cleanupMaintenanceIntervalSeconds": 300,
-    "cleanupDebugLogging": true
+    "cleanupDebugLogging": false
 }

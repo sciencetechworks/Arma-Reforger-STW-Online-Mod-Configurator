@@ -1,9 +1,15 @@
 {
     "configurationVersion": 7,
     "automaticGenerationFactions": [
-        "RHS_AFRF"
+        "US",
+        "USSR",
+        "FIA",
+        "RHS_USAF",
+        "RHS_AFRF",
+        "FFAA"
     ],
     "automaticGenerationEnabled": true,
+    "diagnosticsEnabled": true,
     "dormantStartEnabled": true,
     "dormantStartPrewarmDistanceMeters": 1200.0,
     "sleepWakeEnabled": true,

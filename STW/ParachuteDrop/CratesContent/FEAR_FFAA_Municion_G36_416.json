@@ -1,0 +1,1471 @@
+{
+    "signature": "STW_PERSISTENT_CRATES",
+    "version": 2,
+    "crates": [
+        {
+            "version": 2,
+            "inventoryFormat": "STW_INVENTORY_TREE_V2_4",
+            "persistentId": "STW_CRATE_FEAR_FFAA_MUNICION_G36_416",
+            "position": [
+                1757.8609619140625,
+                39.0,
+                2845.568115234375
+            ],
+            "angles": [
+                -5.008955668017734e-06,
+                0.0,
+                -0.0
+            ],
+            "initialMarkerPosition": [
+                1757.8609619140625,
+                39.0,
+                2845.568115234375
+            ],
+            "capacity": 250,
+            "factionKey": "FFAA",
+            "items": [
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{03948E8E9B26534A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{502ACBC5652846C4}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{863C12E01F9924A4}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_M8556_Last5Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{A961D8053C506552}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{BB85FDAE031013B3}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M995_AP.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{D8BCF99F9E655D3A}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_Ball.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{E63BF99DC6C00EBE}Prefabs/Weapons/Magazines/Magazine_556x45_G36P_30rnd_M856_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                },
+                {
+                    "prefab": "{4575737B3D3A4506}Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M196_Tracer.et",
+                    "storageSlot": -1,
+                    "slotId": -1,
+                    "magazineAmmo": -1,
+                    "healthScaled": -1.0,
+                    "children": []
+                }
+            ]
+        }
+    ],
+    "tombstones": []
+}
