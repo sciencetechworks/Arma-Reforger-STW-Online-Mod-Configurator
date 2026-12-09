@@ -33,7 +33,7 @@
     "relocationEnabled": false,
     "relocationIntervalHours": 8,
     "relocationPlayerCheckMinutes": 5,
-    "showMarkers": true,
+    "showMarkers": false,
     "markerZoomThreshold": 1.5,
     "showDebugBeacons": false,
     "spawnWarningFlags": false,
