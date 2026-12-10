@@ -10,7 +10,7 @@
     "operatingRadiusMeters": 1500.0,
     "flightSpeedMetersPerSecond": 12.0,
     "scanSectorSizeMeters": 250.0,
-    "detectionRadiusMeters": 600.0,
+    "detectionRadiusMeters": 300.0,
     "ignoreVegetationOcclusion": true,
     "orbitRadiusMeters": 80.0,
     "flightHeightMeters": 15.0,
