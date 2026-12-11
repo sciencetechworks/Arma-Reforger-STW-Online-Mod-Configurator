@@ -35,7 +35,7 @@
     "factionPolicy": "MIXED",
     "factions": [
         "US",
-        "URRS"
+        "USSR"
     ],
     "factionWeights": [
         5.0,
